@@ -1,0 +1,110 @@
+[
+  {
+    "id": "rubric-calibration-1",
+    "index": 1,
+    "criterion": "Agent is ready - and available - to receive call",
+    "maxPoints": 2,
+    "partialScoreExample": 1,
+    "zeroReason": "No greeting / poor readiness.",
+    "partialReason": "Greeting exists but intro or purpose is incomplete.",
+    "fullReason": "Professional greeting, proper intro, ready to receive the call.",
+    "matrixProcedure": "Correct greeting/intro; professional tone; sets purpose.",
+    "sheet": "Rubric (Calibration)"
+  },
+  {
+    "id": "rubric-calibration-2",
+    "index": 2,
+    "criterion": "Verification",
+    "maxPoints": 8,
+    "partialScoreExample": 4,
+    "zeroReason": "No verification before process.",
+    "partialReason": "Some required details verified, but one or more key fields were missed.",
+    "fullReason": "All required caller and booking details verified before any process.",
+    "matrixProcedure": "First and last name, itinerary number, hotel name, and booking dates confirmed.",
+    "sheet": "Rubric (Calibration)"
+  },
+  {
+    "id": "rubric-calibration-3",
+    "index": 3,
+    "criterion": "Acknowledges Need / Empathy / Reiteration",
+    "maxPoints": 10,
+    "partialScoreExample": 5,
+    "zeroReason": "No empathy or acknowledgment.",
+    "partialReason": "Acknowledges or shows empathy, but does not fully restate the need.",
+    "fullReason": "Acknowledges request, restates need, and uses empathetic language.",
+    "matrixProcedure": "Evaluator confirms the customer’s need was clearly acknowledged.",
+    "sheet": "Rubric (Calibration)"
+  },
+  {
+    "id": "rubric-calibration-4",
+    "index": 4,
+    "criterion": "Matrix Compliance (Process + Escalation + Tools)",
+    "maxPoints": 20,
+    "partialScoreExample": 10,
+    "zeroReason": "Incorrect process or escalation path used.",
+    "partialReason": "Mostly follows the matrix but misses a required step, tool, or timeline.",
+    "fullReason": "Follows the correct matrix process, uses correct tools, escalation path, and timelines.",
+    "matrixProcedure": "Slack / Refund Queue / Ticket / Supervisor steps match the matrix.",
+    "sheet": "Rubric (Calibration)"
+  },
+  {
+    "id": "rubric-calibration-5",
+    "index": 5,
+    "criterion": "Ownership & Solutioning",
+    "maxPoints": 10,
+    "partialScoreExample": 5,
+    "zeroReason": "No ownership or weak direction.",
+    "partialReason": "Attempts to help but next step is not fully clear.",
+    "fullReason": "Owns the issue, explores solutions, and gives clear next steps.",
+    "matrixProcedure": "Evaluator confirms the agent drove the interaction forward.",
+    "sheet": "Rubric (Calibration)"
+  },
+  {
+    "id": "rubric-calibration-6",
+    "index": 6,
+    "criterion": "Efficiency & Expectations",
+    "maxPoints": 10,
+    "partialScoreExample": 5,
+    "zeroReason": "No clear expectations or poor hold management.",
+    "partialReason": "Some expectations provided, but timeline / updates were incomplete.",
+    "fullReason": "Clear timeline, proper hold use, proactive updates, and progress communication.",
+    "matrixProcedure": "Evaluator confirms expectations were managed throughout the call.",
+    "sheet": "Rubric (Calibration)"
+  },
+  {
+    "id": "rubric-calibration-7",
+    "index": 7,
+    "criterion": "Documentation Quality",
+    "maxPoints": 20,
+    "partialScoreExample": 10,
+    "zeroReason": "Missing or incorrect notes.",
+    "partialReason": "Notes exist but are incomplete or vague.",
+    "fullReason": "Notes are complete, accurate, and aligned with the action taken.",
+    "matrixProcedure": "Evaluator checks case notes against the call outcome.",
+    "sheet": "Rubric (Calibration)"
+  },
+  {
+    "id": "rubric-calibration-8",
+    "index": 8,
+    "criterion": "Recap & Next Steps",
+    "maxPoints": 10,
+    "partialScoreExample": 5,
+    "zeroReason": "No recap or unclear ending.",
+    "partialReason": "Some recap provided, but next step not fully confirmed.",
+    "fullReason": "Clear recap, confirms next step, and closes professionally.",
+    "matrixProcedure": "Evaluator confirms the close was complete.",
+    "sheet": "Rubric (Calibration)"
+  },
+  {
+    "id": "rubric-calibration-9",
+    "index": 9,
+    "criterion": "Telephone Technique / Communication",
+    "maxPoints": 10,
+    "partialScoreExample": 5,
+    "zeroReason": "Poor tone, weak listening, or lack of control.",
+    "partialReason": "Generally professional, but pacing, confidence, or listening was inconsistent.",
+    "fullReason": "Strong communication, active listening, confidence, and professional call control.",
+    "matrixProcedure": "Evaluator checks clarity, control, tone, and listening.",
+    "sheet": "Rubric (Calibration)"
+  }
+]

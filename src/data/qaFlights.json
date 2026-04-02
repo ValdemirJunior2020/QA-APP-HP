@@ -1,0 +1,101 @@
+[
+  {
+    "id": "qa-form-flights-1",
+    "index": 1,
+    "criterion": "Agent is ready - and available - to receive call",
+    "maxPoints": 2,
+    "scoreExample": 2,
+    "meetsExample": "NA",
+    "keyChecks": "Correct greeting/intro; professional tone; sets purpose for a flight service call.",
+    "evidenceNotes": "",
+    "sheet": "QA Form - Flights"
+  },
+  {
+    "id": "qa-form-flights-2",
+    "index": 2,
+    "criterion": "Must confirm and request all relevant information from the caller before triggering any flight process. (first and last name, reservation number/itinerary, and reason for contact.)",
+    "maxPoints": 8,
+    "scoreExample": 8,
+    "meetsExample": "NA",
+    "keyChecks": "Agent confirms customer identity and reservation context before creating a Flyus support ticket.",
+    "evidenceNotes": "",
+    "sheet": "QA Form - Flights"
+  },
+  {
+    "id": "qa-form-flights-3",
+    "index": 3,
+    "criterion": "Acknowledges Need / Empathy / Reiteration",
+    "maxPoints": 10,
+    "scoreExample": 5,
+    "meetsExample": "",
+    "keyChecks": "Acknowledges request; restates flight need; empathetic language.",
+    "evidenceNotes": "",
+    "sheet": "QA Form - Flights"
+  },
+  {
+    "id": "qa-form-flights-4",
+    "index": 4,
+    "criterion": "FLYus Process Compliance (Ticket + Escalation + Tools)",
+    "maxPoints": 20,
+    "scoreExample": 10,
+    "meetsExample": "",
+    "keyChecks": "Uses Create Flyus Support Ticket correctly; follows Tier 2 workflow; if airport/immediate need, opens ticket, alerts general Slack, and involves TL/direct support.",
+    "evidenceNotes": "",
+    "sheet": "QA Form - Flights"
+  },
+  {
+    "id": "qa-form-flights-5",
+    "index": 5,
+    "criterion": "Ownership & Solutioning",
+    "maxPoints": 10,
+    "scoreExample": 10,
+    "meetsExample": "",
+    "keyChecks": "Takes ownership, explains next step clearly, and keeps the customer supported until the handoff is clear.",
+    "evidenceNotes": "",
+    "sheet": "QA Form - Flights"
+  },
+  {
+    "id": "qa-form-flights-6",
+    "index": 6,
+    "criterion": "Efficiency & Expectations",
+    "maxPoints": 10,
+    "scoreExample": 5,
+    "meetsExample": "",
+    "keyChecks": "Sets correct expectation that a representative will reach out within 24 hours (probably sooner), manages hold usage appropriately, and communicates progress / next steps clearly.",
+    "evidenceNotes": "",
+    "sheet": "QA Form - Flights"
+  },
+  {
+    "id": "qa-form-flights-7",
+    "index": 7,
+    "criterion": "Documentation Quality",
+    "maxPoints": 20,
+    "scoreExample": null,
+    "meetsExample": "",
+    "keyChecks": "Ticket notes are complete, accurate, and include ALL relevant information needed by Tier 2 to act.",
+    "evidenceNotes": "",
+    "sheet": "QA Form - Flights"
+  },
+  {
+    "id": "qa-form-flights-9",
+    "index": 9,
+    "criterion": "Telephone Technique / Communication",
+    "maxPoints": 10,
+    "scoreExample": 10,
+    "meetsExample": "",
+    "keyChecks": "Clear pace, confidence, active listening, professional call control, and no dead air.",
+    "evidenceNotes": "",
+    "sheet": "QA Form - Flights"
+  },
+  {
+    "id": "qa-form-flights-8",
+    "index": 8,
+    "criterion": "Recap & Next Steps",
+    "maxPoints": 10,
+    "scoreExample": null,
+    "meetsExample": "",
+    "keyChecks": "Summarizes outcome, confirms ticket / next step, and closes clearly.",
+    "evidenceNotes": "",
+    "sheet": "QA Form - Flights"
+  }
+]

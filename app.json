@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "HP Mastery",
+    "slug": "hp-mastery",
+    "scheme": "hpmastery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B2239"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.valdemirjunior.hpmastery"
+    },
+    "android": {
+      "package": "com.valdemirjunior.hpmastery"
+    }
+  }
+}

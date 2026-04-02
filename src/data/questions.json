@@ -1,0 +1,3096 @@
+[
+  {
+    "id": "q-1",
+    "category": "QA Form & Rubric",
+    "prompt": "Which behavior earns full points for 'Agent is ready - and available - to receive call'?",
+    "options": [
+      "Professional greeting, proper intro, ready to receive the call.",
+      "Greeting exists but intro or purpose is incomplete.",
+      "No greeting / poor readiness.",
+      "It is optional if the guest sounds calm."
+    ],
+    "correctIndex": 0,
+    "explanation": "Professional greeting, proper intro, ready to receive the call.",
+    "matrixReference": "Correct greeting/intro; professional tone; sets purpose.",
+    "sourceType": "rubric",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-2",
+    "category": "QA Form & Rubric",
+    "prompt": "What usually causes zero points for 'Agent is ready - and available - to receive call'?",
+    "options": [
+      "No greeting / poor readiness.",
+      "Professional greeting, proper intro, ready to receive the call.",
+      "Greeting exists but intro or purpose is incomplete.",
+      "Scoring is based only on call length."
+    ],
+    "correctIndex": 0,
+    "explanation": "No greeting / poor readiness.",
+    "matrixReference": "Correct greeting/intro; professional tone; sets purpose.",
+    "sourceType": "rubric",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-3",
+    "category": "QA Form & Rubric",
+    "prompt": "Which behavior earns full points for 'Verification'?",
+    "options": [
+      "All required caller and booking details verified before any process.",
+      "Some required details verified, but one or more key fields were missed.",
+      "No verification before process.",
+      "It is optional if the guest sounds calm."
+    ],
+    "correctIndex": 0,
+    "explanation": "All required caller and booking details verified before any process.",
+    "matrixReference": "First and last name, itinerary number, hotel name, and booking dates confirmed.",
+    "sourceType": "rubric",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-4",
+    "category": "QA Form & Rubric",
+    "prompt": "What usually causes zero points for 'Verification'?",
+    "options": [
+      "No verification before process.",
+      "All required caller and booking details verified before any process.",
+      "Some required details verified, but one or more key fields were missed.",
+      "Scoring is based only on call length."
+    ],
+    "correctIndex": 0,
+    "explanation": "No verification before process.",
+    "matrixReference": "First and last name, itinerary number, hotel name, and booking dates confirmed.",
+    "sourceType": "rubric",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-5",
+    "category": "QA Form & Rubric",
+    "prompt": "Which behavior earns full points for 'Acknowledges Need / Empathy / Reiteration'?",
+    "options": [
+      "Acknowledges request, restates need, and uses empathetic language.",
+      "Acknowledges or shows empathy, but does not fully restate the need.",
+      "No empathy or acknowledgment.",
+      "It is optional if the guest sounds calm."
+    ],
+    "correctIndex": 0,
+    "explanation": "Acknowledges request, restates need, and uses empathetic language.",
+    "matrixReference": "Evaluator confirms the customer’s need was clearly acknowledged.",
+    "sourceType": "rubric",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-6",
+    "category": "QA Form & Rubric",
+    "prompt": "What usually causes zero points for 'Acknowledges Need / Empathy / Reiteration'?",
+    "options": [
+      "No empathy or acknowledgment.",
+      "Acknowledges request, restates need, and uses empathetic language.",
+      "Acknowledges or shows empathy, but does not fully restate the need.",
+      "Scoring is based only on call length."
+    ],
+    "correctIndex": 0,
+    "explanation": "No empathy or acknowledgment.",
+    "matrixReference": "Evaluator confirms the customer’s need was clearly acknowledged.",
+    "sourceType": "rubric",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-7",
+    "category": "QA Form & Rubric",
+    "prompt": "Which behavior earns full points for 'Matrix Compliance (Process + Escalation + Tools)'?",
+    "options": [
+      "Follows the correct matrix process, uses correct tools, escalation path, and timelines.",
+      "Mostly follows the matrix but misses a required step, tool, or timeline.",
+      "Incorrect process or escalation path used.",
+      "It is optional if the guest sounds calm."
+    ],
+    "correctIndex": 0,
+    "explanation": "Follows the correct matrix process, uses correct tools, escalation path, and timelines.",
+    "matrixReference": "Slack / Refund Queue / Ticket / Supervisor steps match the matrix.",
+    "sourceType": "rubric",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-8",
+    "category": "QA Form & Rubric",
+    "prompt": "What usually causes zero points for 'Matrix Compliance (Process + Escalation + Tools)'?",
+    "options": [
+      "Incorrect process or escalation path used.",
+      "Follows the correct matrix process, uses correct tools, escalation path, and timelines.",
+      "Mostly follows the matrix but misses a required step, tool, or timeline.",
+      "Scoring is based only on call length."
+    ],
+    "correctIndex": 0,
+    "explanation": "Incorrect process or escalation path used.",
+    "matrixReference": "Slack / Refund Queue / Ticket / Supervisor steps match the matrix.",
+    "sourceType": "rubric",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-9",
+    "category": "QA Form & Rubric",
+    "prompt": "Which behavior earns full points for 'Ownership & Solutioning'?",
+    "options": [
+      "Owns the issue, explores solutions, and gives clear next steps.",
+      "Attempts to help but next step is not fully clear.",
+      "No ownership or weak direction.",
+      "It is optional if the guest sounds calm."
+    ],
+    "correctIndex": 0,
+    "explanation": "Owns the issue, explores solutions, and gives clear next steps.",
+    "matrixReference": "Evaluator confirms the agent drove the interaction forward.",
+    "sourceType": "rubric",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-10",
+    "category": "QA Form & Rubric",
+    "prompt": "What usually causes zero points for 'Ownership & Solutioning'?",
+    "options": [
+      "No ownership or weak direction.",
+      "Owns the issue, explores solutions, and gives clear next steps.",
+      "Attempts to help but next step is not fully clear.",
+      "Scoring is based only on call length."
+    ],
+    "correctIndex": 0,
+    "explanation": "No ownership or weak direction.",
+    "matrixReference": "Evaluator confirms the agent drove the interaction forward.",
+    "sourceType": "rubric",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-11",
+    "category": "QA Form & Rubric",
+    "prompt": "Which behavior earns full points for 'Efficiency & Expectations'?",
+    "options": [
+      "Clear timeline, proper hold use, proactive updates, and progress communication.",
+      "Some expectations provided, but timeline / updates were incomplete.",
+      "No clear expectations or poor hold management.",
+      "It is optional if the guest sounds calm."
+    ],
+    "correctIndex": 0,
+    "explanation": "Clear timeline, proper hold use, proactive updates, and progress communication.",
+    "matrixReference": "Evaluator confirms expectations were managed throughout the call.",
+    "sourceType": "rubric",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-12",
+    "category": "QA Form & Rubric",
+    "prompt": "What usually causes zero points for 'Efficiency & Expectations'?",
+    "options": [
+      "No clear expectations or poor hold management.",
+      "Clear timeline, proper hold use, proactive updates, and progress communication.",
+      "Some expectations provided, but timeline / updates were incomplete.",
+      "Scoring is based only on call length."
+    ],
+    "correctIndex": 0,
+    "explanation": "No clear expectations or poor hold management.",
+    "matrixReference": "Evaluator confirms expectations were managed throughout the call.",
+    "sourceType": "rubric",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-13",
+    "category": "QA Form & Rubric",
+    "prompt": "Which behavior earns full points for 'Documentation Quality'?",
+    "options": [
+      "Notes are complete, accurate, and aligned with the action taken.",
+      "Notes exist but are incomplete or vague.",
+      "Missing or incorrect notes.",
+      "It is optional if the guest sounds calm."
+    ],
+    "correctIndex": 0,
+    "explanation": "Notes are complete, accurate, and aligned with the action taken.",
+    "matrixReference": "Evaluator checks case notes against the call outcome.",
+    "sourceType": "rubric",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-14",
+    "category": "QA Form & Rubric",
+    "prompt": "What usually causes zero points for 'Documentation Quality'?",
+    "options": [
+      "Missing or incorrect notes.",
+      "Notes are complete, accurate, and aligned with the action taken.",
+      "Notes exist but are incomplete or vague.",
+      "Scoring is based only on call length."
+    ],
+    "correctIndex": 0,
+    "explanation": "Missing or incorrect notes.",
+    "matrixReference": "Evaluator checks case notes against the call outcome.",
+    "sourceType": "rubric",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-15",
+    "category": "QA Form & Rubric",
+    "prompt": "Which behavior earns full points for 'Recap & Next Steps'?",
+    "options": [
+      "Clear recap, confirms next step, and closes professionally.",
+      "Some recap provided, but next step not fully confirmed.",
+      "No recap or unclear ending.",
+      "It is optional if the guest sounds calm."
+    ],
+    "correctIndex": 0,
+    "explanation": "Clear recap, confirms next step, and closes professionally.",
+    "matrixReference": "Evaluator confirms the close was complete.",
+    "sourceType": "rubric",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-16",
+    "category": "QA Form & Rubric",
+    "prompt": "What usually causes zero points for 'Recap & Next Steps'?",
+    "options": [
+      "No recap or unclear ending.",
+      "Clear recap, confirms next step, and closes professionally.",
+      "Some recap provided, but next step not fully confirmed.",
+      "Scoring is based only on call length."
+    ],
+    "correctIndex": 0,
+    "explanation": "No recap or unclear ending.",
+    "matrixReference": "Evaluator confirms the close was complete.",
+    "sourceType": "rubric",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-17",
+    "category": "QA Form & Rubric",
+    "prompt": "Which behavior earns full points for 'Telephone Technique / Communication'?",
+    "options": [
+      "Strong communication, active listening, confidence, and professional call control.",
+      "Generally professional, but pacing, confidence, or listening was inconsistent.",
+      "Poor tone, weak listening, or lack of control.",
+      "It is optional if the guest sounds calm."
+    ],
+    "correctIndex": 0,
+    "explanation": "Strong communication, active listening, confidence, and professional call control.",
+    "matrixReference": "Evaluator checks clarity, control, tone, and listening.",
+    "sourceType": "rubric",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-18",
+    "category": "QA Form & Rubric",
+    "prompt": "What usually causes zero points for 'Telephone Technique / Communication'?",
+    "options": [
+      "Poor tone, weak listening, or lack of control.",
+      "Strong communication, active listening, confidence, and professional call control.",
+      "Generally professional, but pacing, confidence, or listening was inconsistent.",
+      "Scoring is based only on call length."
+    ],
+    "correctIndex": 0,
+    "explanation": "Poor tone, weak listening, or lack of control.",
+    "matrixReference": "Evaluator checks clarity, control, tone, and listening.",
+    "sourceType": "rubric",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-19",
+    "category": "FLYus Flights",
+    "prompt": "For FLYus calls, what earns full points for 'Agent is ready - and available - to receive call'?",
+    "options": [
+      "Professional greeting, proper intro, ready to receive the call.",
+      "Greeting exists but intro or purpose is incomplete.",
+      "No greeting / poor readiness.",
+      "Skip it if the flight is urgent."
+    ],
+    "correctIndex": 0,
+    "explanation": "Professional greeting, proper intro, ready to receive the call.",
+    "matrixReference": "Correct greeting/intro; professional tone; sets purpose for a flight service call.",
+    "sourceType": "rubric-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-20",
+    "category": "FLYus Flights",
+    "prompt": "Which mistake would lose points on the FLYus criterion 'Agent is ready - and available - to receive call'?",
+    "options": [
+      "No greeting / poor readiness.",
+      "Professional greeting, proper intro, ready to receive the call.",
+      "Greeting exists but intro or purpose is incomplete.",
+      "Only documenting the ticket number."
+    ],
+    "correctIndex": 0,
+    "explanation": "No greeting / poor readiness.",
+    "matrixReference": "Correct greeting/intro; professional tone; sets purpose for a flight service call.",
+    "sourceType": "rubric-flights",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-21",
+    "category": "FLYus Flights",
+    "prompt": "For FLYus calls, what earns full points for 'Verification'?",
+    "options": [
+      "All required caller and flight reservation details verified before any process.",
+      "Some required details verified, but one or more key flight fields were missed.",
+      "No verification before process.",
+      "Skip it if the flight is urgent."
+    ],
+    "correctIndex": 0,
+    "explanation": "All required caller and flight reservation details verified before any process.",
+    "matrixReference": "First and last name, reservation number / itinerary, and reason for contact confirmed.",
+    "sourceType": "rubric-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-22",
+    "category": "FLYus Flights",
+    "prompt": "Which mistake would lose points on the FLYus criterion 'Verification'?",
+    "options": [
+      "No verification before process.",
+      "All required caller and flight reservation details verified before any process.",
+      "Some required details verified, but one or more key flight fields were missed.",
+      "Only documenting the ticket number."
+    ],
+    "correctIndex": 0,
+    "explanation": "No verification before process.",
+    "matrixReference": "First and last name, reservation number / itinerary, and reason for contact confirmed.",
+    "sourceType": "rubric-flights",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-23",
+    "category": "FLYus Flights",
+    "prompt": "For FLYus calls, what earns full points for 'Acknowledges Need / Empathy / Reiteration'?",
+    "options": [
+      "Acknowledges request, restates flight need, and uses empathetic language.",
+      "Acknowledges or shows empathy, but does not fully restate the flight need.",
+      "No empathy or acknowledgment.",
+      "Skip it if the flight is urgent."
+    ],
+    "correctIndex": 0,
+    "explanation": "Acknowledges request, restates flight need, and uses empathetic language.",
+    "matrixReference": "Evaluator confirms the customer’s flight need was clearly acknowledged.",
+    "sourceType": "rubric-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-24",
+    "category": "FLYus Flights",
+    "prompt": "Which mistake would lose points on the FLYus criterion 'Acknowledges Need / Empathy / Reiteration'?",
+    "options": [
+      "No empathy or acknowledgment.",
+      "Acknowledges request, restates flight need, and uses empathetic language.",
+      "Acknowledges or shows empathy, but does not fully restate the flight need.",
+      "Only documenting the ticket number."
+    ],
+    "correctIndex": 0,
+    "explanation": "No empathy or acknowledgment.",
+    "matrixReference": "Evaluator confirms the customer’s flight need was clearly acknowledged.",
+    "sourceType": "rubric-flights",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-25",
+    "category": "FLYus Flights",
+    "prompt": "For FLYus calls, what earns full points for 'FLYus Process Compliance (Ticket + Escalation + Tools)'?",
+    "options": [
+      "Follows the correct Flyus process, uses correct tools, escalation path, and timelines.",
+      "Mostly follows the Flyus process but misses a required step, tool, or urgency action.",
+      "Incorrect process or escalation path used.",
+      "Skip it if the flight is urgent."
+    ],
+    "correctIndex": 0,
+    "explanation": "Follows the correct Flyus process, uses correct tools, escalation path, and timelines.",
+    "matrixReference": "Create Flyus Support Ticket used; Tier 2 workflow explained; urgent airport escalation followed when applicable.",
+    "sourceType": "rubric-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-26",
+    "category": "FLYus Flights",
+    "prompt": "Which mistake would lose points on the FLYus criterion 'FLYus Process Compliance (Ticket + Escalation + Tools)'?",
+    "options": [
+      "Incorrect process or escalation path used.",
+      "Follows the correct Flyus process, uses correct tools, escalation path, and timelines.",
+      "Mostly follows the Flyus process but misses a required step, tool, or urgency action.",
+      "Only documenting the ticket number."
+    ],
+    "correctIndex": 0,
+    "explanation": "Incorrect process or escalation path used.",
+    "matrixReference": "Create Flyus Support Ticket used; Tier 2 workflow explained; urgent airport escalation followed when applicable.",
+    "sourceType": "rubric-flights",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-27",
+    "category": "FLYus Flights",
+    "prompt": "For FLYus calls, what earns full points for 'Ownership & Solutioning'?",
+    "options": [
+      "Owns the issue, explains the next step clearly, and supports the customer through handoff.",
+      "Attempts to help but next step is not fully clear.",
+      "No ownership or weak direction.",
+      "Skip it if the flight is urgent."
+    ],
+    "correctIndex": 0,
+    "explanation": "Owns the issue, explains the next step clearly, and supports the customer through handoff.",
+    "matrixReference": "Evaluator confirms the agent drove the interaction forward.",
+    "sourceType": "rubric-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-28",
+    "category": "FLYus Flights",
+    "prompt": "Which mistake would lose points on the FLYus criterion 'Ownership & Solutioning'?",
+    "options": [
+      "No ownership or weak direction.",
+      "Owns the issue, explains the next step clearly, and supports the customer through handoff.",
+      "Attempts to help but next step is not fully clear.",
+      "Only documenting the ticket number."
+    ],
+    "correctIndex": 0,
+    "explanation": "No ownership or weak direction.",
+    "matrixReference": "Evaluator confirms the agent drove the interaction forward.",
+    "sourceType": "rubric-flights",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-29",
+    "category": "FLYus Flights",
+    "prompt": "For FLYus calls, what earns full points for 'Efficiency & Expectations'?",
+    "options": [
+      "Clear 24-hour follow-up expectation, proper hold use, proactive updates, and progress communication.",
+      "Some expectations provided, but follow-up timeline / updates were incomplete.",
+      "No clear expectations or poor hold management.",
+      "Skip it if the flight is urgent."
+    ],
+    "correctIndex": 0,
+    "explanation": "Clear 24-hour follow-up expectation, proper hold use, proactive updates, and progress communication.",
+    "matrixReference": "Evaluator confirms expectations were managed throughout the call.",
+    "sourceType": "rubric-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-30",
+    "category": "FLYus Flights",
+    "prompt": "Which mistake would lose points on the FLYus criterion 'Efficiency & Expectations'?",
+    "options": [
+      "No clear expectations or poor hold management.",
+      "Clear 24-hour follow-up expectation, proper hold use, proactive updates, and progress communication.",
+      "Some expectations provided, but follow-up timeline / updates were incomplete.",
+      "Only documenting the ticket number."
+    ],
+    "correctIndex": 0,
+    "explanation": "No clear expectations or poor hold management.",
+    "matrixReference": "Evaluator confirms expectations were managed throughout the call.",
+    "sourceType": "rubric-flights",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-31",
+    "category": "FLYus Flights",
+    "prompt": "For FLYus calls, what earns full points for 'Documentation Quality'?",
+    "options": [
+      "Ticket notes are complete, accurate, and include all relevant information needed by Tier 2.",
+      "Notes exist but are incomplete, vague, or missing important flight details.",
+      "Missing or incorrect notes.",
+      "Skip it if the flight is urgent."
+    ],
+    "correctIndex": 0,
+    "explanation": "Ticket notes are complete, accurate, and include all relevant information needed by Tier 2.",
+    "matrixReference": "Evaluator checks that notes match the call outcome and include the details needed for follow-up.",
+    "sourceType": "rubric-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-32",
+    "category": "FLYus Flights",
+    "prompt": "Which mistake would lose points on the FLYus criterion 'Documentation Quality'?",
+    "options": [
+      "Missing or incorrect notes.",
+      "Ticket notes are complete, accurate, and include all relevant information needed by Tier 2.",
+      "Notes exist but are incomplete, vague, or missing important flight details.",
+      "Only documenting the ticket number."
+    ],
+    "correctIndex": 0,
+    "explanation": "Missing or incorrect notes.",
+    "matrixReference": "Evaluator checks that notes match the call outcome and include the details needed for follow-up.",
+    "sourceType": "rubric-flights",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-33",
+    "category": "FLYus Flights",
+    "prompt": "For FLYus calls, what earns full points for 'Recap & Next Steps'?",
+    "options": [
+      "Clear recap, confirms ticket / next step, and closes professionally.",
+      "Some recap provided, but ticket / next step not fully confirmed.",
+      "No recap or unclear ending.",
+      "Skip it if the flight is urgent."
+    ],
+    "correctIndex": 0,
+    "explanation": "Clear recap, confirms ticket / next step, and closes professionally.",
+    "matrixReference": "Evaluator confirms the close was complete.",
+    "sourceType": "rubric-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-34",
+    "category": "FLYus Flights",
+    "prompt": "Which mistake would lose points on the FLYus criterion 'Recap & Next Steps'?",
+    "options": [
+      "No recap or unclear ending.",
+      "Clear recap, confirms ticket / next step, and closes professionally.",
+      "Some recap provided, but ticket / next step not fully confirmed.",
+      "Only documenting the ticket number."
+    ],
+    "correctIndex": 0,
+    "explanation": "No recap or unclear ending.",
+    "matrixReference": "Evaluator confirms the close was complete.",
+    "sourceType": "rubric-flights",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-35",
+    "category": "FLYus Flights",
+    "prompt": "For FLYus calls, what earns full points for 'Telephone Technique / Communication'?",
+    "options": [
+      "Strong communication, active listening, confidence, and professional call control.",
+      "Generally professional, but pacing, confidence, or listening was inconsistent.",
+      "Poor tone, weak listening, or lack of control.",
+      "Skip it if the flight is urgent."
+    ],
+    "correctIndex": 0,
+    "explanation": "Strong communication, active listening, confidence, and professional call control.",
+    "matrixReference": "Evaluator checks clarity, control, tone, and listening.",
+    "sourceType": "rubric-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-36",
+    "category": "FLYus Flights",
+    "prompt": "Which mistake would lose points on the FLYus criterion 'Telephone Technique / Communication'?",
+    "options": [
+      "Poor tone, weak listening, or lack of control.",
+      "Strong communication, active listening, confidence, and professional call control.",
+      "Generally professional, but pacing, confidence, or listening was inconsistent.",
+      "Only documenting the ticket number."
+    ],
+    "correctIndex": 0,
+    "explanation": "Poor tone, weak listening, or lack of control.",
+    "matrixReference": "Evaluator checks clarity, control, tone, and listening.",
+    "sourceType": "rubric-flights",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-37",
+    "category": "Matrix Compliance",
+    "prompt": "What should the evaluator confirm for 'Agent is ready - and available - to receive call'?",
+    "options": [
+      "Agent answers promptly, introduces professionally, and sets purpose.",
+      "The agent may skip this during peak hours.",
+      "Only ticket agents follow this.",
+      "Only the supplier handles this."
+    ],
+    "correctIndex": 0,
+    "explanation": "Agent answers promptly, introduces professionally, and sets purpose.",
+    "matrixReference": "Opening / Readiness",
+    "sourceType": "matrix-ref",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-38",
+    "category": "Matrix Compliance",
+    "prompt": "What should the evaluator confirm for 'Verification'?",
+    "options": [
+      "Confirms first name, last name, itinerary number, hotel name, and booking dates before action.",
+      "The agent may skip this during peak hours.",
+      "Only ticket agents follow this.",
+      "Only the supplier handles this."
+    ],
+    "correctIndex": 0,
+    "explanation": "Confirms first name, last name, itinerary number, hotel name, and booking dates before action.",
+    "matrixReference": "Verification Procedure",
+    "sourceType": "matrix-ref",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-39",
+    "category": "Matrix Compliance",
+    "prompt": "What should the evaluator confirm for 'Acknowledges Need / Empathy / Reiteration'?",
+    "options": [
+      "Acknowledges concern, restates need, and uses empathetic language.",
+      "The agent may skip this during peak hours.",
+      "Only ticket agents follow this.",
+      "Only the supplier handles this."
+    ],
+    "correctIndex": 0,
+    "explanation": "Acknowledges concern, restates need, and uses empathetic language.",
+    "matrixReference": "Customer Handling",
+    "sourceType": "matrix-ref",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-40",
+    "category": "Matrix Compliance",
+    "prompt": "What should the evaluator confirm for 'Matrix Compliance (Process + Escalation + Tools)'?",
+    "options": [
+      "Uses correct workflow, escalation path, and required tools according to matrix.",
+      "The agent may skip this during peak hours.",
+      "Only ticket agents follow this.",
+      "Only the supplier handles this."
+    ],
+    "correctIndex": 0,
+    "explanation": "Uses correct workflow, escalation path, and required tools according to matrix.",
+    "matrixReference": "Service Matrix",
+    "sourceType": "matrix-ref",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-41",
+    "category": "Matrix Compliance",
+    "prompt": "What should the evaluator confirm for 'Ownership & Solutioning'?",
+    "options": [
+      "Drives toward resolution and gives the right options.",
+      "The agent may skip this during peak hours.",
+      "Only ticket agents follow this.",
+      "Only the supplier handles this."
+    ],
+    "correctIndex": 0,
+    "explanation": "Drives toward resolution and gives the right options.",
+    "matrixReference": "Issue Resolution",
+    "sourceType": "matrix-ref",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-42",
+    "category": "Matrix Compliance",
+    "prompt": "What should the evaluator confirm for 'Efficiency & Expectations'?",
+    "options": [
+      "Sets timelines, uses hold correctly, and keeps customer informed.",
+      "The agent may skip this during peak hours.",
+      "Only ticket agents follow this.",
+      "Only the supplier handles this."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sets timelines, uses hold correctly, and keeps customer informed.",
+    "matrixReference": "Communication Standards",
+    "sourceType": "matrix-ref",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-43",
+    "category": "Matrix Compliance",
+    "prompt": "What should the evaluator confirm for 'Documentation Quality'?",
+    "options": [
+      "Documents issue, action taken, and outcome clearly.",
+      "The agent may skip this during peak hours.",
+      "Only ticket agents follow this.",
+      "Only the supplier handles this."
+    ],
+    "correctIndex": 0,
+    "explanation": "Documents issue, action taken, and outcome clearly.",
+    "matrixReference": "Case Notes",
+    "sourceType": "matrix-ref",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-44",
+    "category": "Matrix Compliance",
+    "prompt": "What should the evaluator confirm for 'Recap & Next Steps'?",
+    "options": [
+      "Summarizes outcome and confirms next step.",
+      "The agent may skip this during peak hours.",
+      "Only ticket agents follow this.",
+      "Only the supplier handles this."
+    ],
+    "correctIndex": 0,
+    "explanation": "Summarizes outcome and confirms next step.",
+    "matrixReference": "Closing Procedure",
+    "sourceType": "matrix-ref",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-45",
+    "category": "Matrix Compliance",
+    "prompt": "What should the evaluator confirm for 'Telephone Technique / Communication'?",
+    "options": [
+      "Professional tone, active listening, confidence, control. No Dead Air",
+      "The agent may skip this during peak hours.",
+      "Only ticket agents follow this.",
+      "Only the supplier handles this."
+    ],
+    "correctIndex": 0,
+    "explanation": "Professional tone, active listening, confidence, control. No Dead Air",
+    "matrixReference": "Call Handling",
+    "sourceType": "matrix-ref",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-46",
+    "category": "FLYus Flights",
+    "prompt": "Which evaluator check matches the FLYus matrix for 'Agent is ready - and available - to receive call'?",
+    "options": [
+      "Agent answers promptly, introduces professionally, and sounds ready to assist with a flight service call.",
+      "Skip verification if the caller is upset.",
+      "Only use empathy after the ticket is created.",
+      "Document later if time allows."
+    ],
+    "correctIndex": 0,
+    "explanation": "Agent answers promptly, introduces professionally, and sounds ready to assist with a flight service call.",
+    "matrixReference": "Opening / Readiness",
+    "sourceType": "matrix-ref-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-47",
+    "category": "FLYus Flights",
+    "prompt": "Which evaluator check matches the FLYus matrix for 'Verification'?",
+    "options": [
+      "Confirms first name, last name, reservation number/itinerary, and reason for contact before action.",
+      "Skip verification if the caller is upset.",
+      "Only use empathy after the ticket is created.",
+      "Document later if time allows."
+    ],
+    "correctIndex": 0,
+    "explanation": "Confirms first name, last name, reservation number/itinerary, and reason for contact before action.",
+    "matrixReference": "Flight Verification Procedure",
+    "sourceType": "matrix-ref-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-48",
+    "category": "FLYus Flights",
+    "prompt": "Which evaluator check matches the FLYus matrix for 'Acknowledges Need / Empathy / Reiteration'?",
+    "options": [
+      "Acknowledges concern, restates the flight issue, and uses empathetic language.",
+      "Skip verification if the caller is upset.",
+      "Only use empathy after the ticket is created.",
+      "Document later if time allows."
+    ],
+    "correctIndex": 0,
+    "explanation": "Acknowledges concern, restates the flight issue, and uses empathetic language.",
+    "matrixReference": "Customer Handling",
+    "sourceType": "matrix-ref-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-49",
+    "category": "FLYus Flights",
+    "prompt": "Which evaluator check matches the FLYus matrix for 'FLYus Process Compliance (Ticket + Escalation + Tools)'?",
+    "options": [
+      "Uses Create Flyus Support Ticket, follows Tier 2 workflow, and uses the urgent airport escalation path when applicable.",
+      "Skip verification if the caller is upset.",
+      "Only use empathy after the ticket is created.",
+      "Document later if time allows."
+    ],
+    "correctIndex": 0,
+    "explanation": "Uses Create Flyus Support Ticket, follows Tier 2 workflow, and uses the urgent airport escalation path when applicable.",
+    "matrixReference": "FlyusService Process",
+    "sourceType": "matrix-ref-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-50",
+    "category": "FLYus Flights",
+    "prompt": "Which evaluator check matches the FLYus matrix for 'Ownership & Solutioning'?",
+    "options": [
+      "Takes ownership, explains the next step clearly, and supports the customer through handoff.",
+      "Skip verification if the caller is upset.",
+      "Only use empathy after the ticket is created.",
+      "Document later if time allows."
+    ],
+    "correctIndex": 0,
+    "explanation": "Takes ownership, explains the next step clearly, and supports the customer through handoff.",
+    "matrixReference": "Issue Resolution",
+    "sourceType": "matrix-ref-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-51",
+    "category": "FLYus Flights",
+    "prompt": "Which evaluator check matches the FLYus matrix for 'Efficiency & Expectations'?",
+    "options": [
+      "Sets correct 24-hour follow-up expectation, uses hold appropriately, and keeps customer informed.",
+      "Skip verification if the caller is upset.",
+      "Only use empathy after the ticket is created.",
+      "Document later if time allows."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sets correct 24-hour follow-up expectation, uses hold appropriately, and keeps customer informed.",
+    "matrixReference": "Communication Standards",
+    "sourceType": "matrix-ref-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-52",
+    "category": "FLYus Flights",
+    "prompt": "Which evaluator check matches the FLYus matrix for 'Documentation Quality'?",
+    "options": [
+      "Documents issue, requested action, dates/details, urgency, and outcome clearly for Tier 2.",
+      "Skip verification if the caller is upset.",
+      "Only use empathy after the ticket is created.",
+      "Document later if time allows."
+    ],
+    "correctIndex": 0,
+    "explanation": "Documents issue, requested action, dates/details, urgency, and outcome clearly for Tier 2.",
+    "matrixReference": "Ticket Notes",
+    "sourceType": "matrix-ref-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-53",
+    "category": "FLYus Flights",
+    "prompt": "Which evaluator check matches the FLYus matrix for 'Recap & Next Steps'?",
+    "options": [
+      "Summarizes outcome, confirms ticket/next step, and closes clearly.",
+      "Skip verification if the caller is upset.",
+      "Only use empathy after the ticket is created.",
+      "Document later if time allows."
+    ],
+    "correctIndex": 0,
+    "explanation": "Summarizes outcome, confirms ticket/next step, and closes clearly.",
+    "matrixReference": "Closing Procedure",
+    "sourceType": "matrix-ref-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-54",
+    "category": "FLYus Flights",
+    "prompt": "Which evaluator check matches the FLYus matrix for 'Telephone Technique / Communication'?",
+    "options": [
+      "Professional tone, active listening, confidence, control, and no dead air.",
+      "Skip verification if the caller is upset.",
+      "Only use empathy after the ticket is created.",
+      "Document later if time allows."
+    ],
+    "correctIndex": 0,
+    "explanation": "Professional tone, active listening, confidence, control, and no dead air.",
+    "matrixReference": "Call Handling",
+    "sourceType": "matrix-ref-flights",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-55",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Reservation not found at check-in'?",
+    "options": [
+      "Follow this process: 1. Call Supplier, 2. If unconfirmed by the Supplier in 20 minutes, 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their ...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "1. Call Supplier, 2. If unconfirmed by the Supplier in 20 minutes, 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their ...",
+    "matrixReference": "Reservation not found at check-in",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-56",
+    "category": "Voice Matrix",
+    "prompt": "For 'Reservation not found at check-in', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: Price review , If new reservation was more and customer paid difference",
+      "Supervisor: YES"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Reservation not found at check-in",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-57",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Overbooking leading to relocation (“walked” reservation) or Hotel Is Closed Down'?",
+    "options": [
+      "Follow this process: 1. Call Supplier, 2. If unconfirmed by the Supplier in 10 minutes, 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their ...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "1. Call Supplier, 2. If unconfirmed by the Supplier in 10 minutes, 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their ...",
+    "matrixReference": "Overbooking leading to relocation (“walked” reservation) or Hotel Is Closed Down",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-58",
+    "category": "Voice Matrix",
+    "prompt": "For 'Overbooking leading to relocation (“walked” reservation) or Hotel Is Closed Down', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: Yes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Overbooking leading to relocation (“walked” reservation) or Hotel Is Closed Down",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-59",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Incorrect guest name or modifying name'?",
+    "options": [
+      "Follow this process: If Name: Call the hotel and ask them to \"add\" the name (not to change the name), 2. If the hotel refuses then call the supplier and ask them to change it. 3. If the supplier is unable please go back to the phone and let the guest know you will rebook them unde...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "If Name: Call the hotel and ask them to \"add\" the name (not to change the name), 2. If the hotel refuses then call the supplier and ask them to change it. 3. If the supplier is unable please go back to the phone and let the guest know you will rebook them unde...",
+    "matrixReference": "Incorrect guest name or modifying name",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-60",
+    "category": "Voice Matrix",
+    "prompt": "For 'Incorrect guest name or modifying name', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: No"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Incorrect guest name or modifying name",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-61",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Incorrect dates or modifying dates'?",
+    "options": [
+      "Follow this process: If the issue is the dates: (Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct dates. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the clie...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "If the issue is the dates: (Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct dates. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the clie...",
+    "matrixReference": "Incorrect dates or modifying dates",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-62",
+    "category": "Voice Matrix",
+    "prompt": "For 'Incorrect dates or modifying dates', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: No"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Incorrect dates or modifying dates",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-63",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Incorrect number of guests or modifying guest count'?",
+    "options": [
+      "Follow this process: If the property is in the USA and not a resort: Call the front desk and have the reservation updated for the correct number of guests. If the hotel property is outside the USA or is a resort: 1. Create a voucher via the refund queue and rebook the guest for th...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "If the property is in the USA and not a resort: Call the front desk and have the reservation updated for the correct number of guests. If the hotel property is outside the USA or is a resort: 1. Create a voucher via the refund queue and rebook the guest for th...",
+    "matrixReference": "Incorrect number of guests or modifying guest count",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-64",
+    "category": "Voice Matrix",
+    "prompt": "For 'Incorrect number of guests or modifying guest count', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: Pice review dropdown",
+      "Supervisor: YES"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Incorrect number of guests or modifying guest count",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-65",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Payment declined at check-in despite prepayment'?",
+    "options": [
+      "Follow this process: 1. Call Supplier, 2. If unpaid by the Supplier in 20 minutes 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their new re...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "1. Call Supplier, 2. If unpaid by the Supplier in 20 minutes 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their new re...",
+    "matrixReference": "Payment declined at check-in despite prepayment",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-66",
+    "category": "Voice Matrix",
+    "prompt": "For 'Payment declined at check-in despite prepayment', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: YES - Only for same day check in's AND DERBYSOFT. DERBYSOFT VIRTUAL CARDS WILL COME FROM HOTELPLANNER. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's AND DERBYSOFT. DERBYSOFT VIRTUAL CARDS WILL COME FROM HOTELPLANNER. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Payment declined at check-in despite prepayment",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-67",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Rebooking due to wrong hotel booked or modifying to a new hotel'?",
+    "options": [
+      "Follow this process: (Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct hotel. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the client is lowering the number o...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "(Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct hotel. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the client is lowering the number o...",
+    "matrixReference": "Rebooking due to wrong hotel booked or modifying to a new hotel",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-68",
+    "category": "Voice Matrix",
+    "prompt": "For 'Rebooking due to wrong hotel booked or modifying to a new hotel', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: Price review , If new reservation was more and was an agent error",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Rebooking due to wrong hotel booked or modifying to a new hotel",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-69",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Shuttle not available to get to property'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation toward ordering an UBER or LYFT and create the refund request in the refund queue. If they decline and say it will cost more than the 15% advise the guest they can book an Uber or Lyft and forward the receipt along with their i...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation toward ordering an UBER or LYFT and create the refund request in the refund queue. If they decline and say it will cost more than the 15% advise the guest they can book an Uber or Lyft and forward the receipt along with their i...",
+    "matrixReference": "Shuttle not available to get to property",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-70",
+    "category": "Voice Matrix",
+    "prompt": "For 'Shuttle not available to get to property', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Shuttle not available to get to property",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-71",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Early check-in or late check-out requests'?",
+    "options": [
+      "Follow this process: Call the hotel and make the request on behalf of the guest.",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Call the hotel and make the request on behalf of the guest.",
+    "matrixReference": "Early check-in or late check-out requests",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-72",
+    "category": "Voice Matrix",
+    "prompt": "For 'Early check-in or late check-out requests', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: NO",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: NO",
+    "matrixReference": "Early check-in or late check-out requests",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-73",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Early check-in or late check-out not honored'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If not agent error then advise these requests are to the discretion of the hotel. If the guest advises this is due to sales agent error then open a ticket for further review.",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If not agent error then advise these requests are to the discretion of the hotel. If the guest advises this is due to sales agent error then open a ticket for further review.",
+    "matrixReference": "Early check-in or late check-out not honored",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-74",
+    "category": "Voice Matrix",
+    "prompt": "For 'Early check-in or late check-out not honored', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Early check-in or late check-out not honored",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-75",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Hotel unaware of special requests or notes'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Hotel unaware of special requests or notes",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-76",
+    "category": "Voice Matrix",
+    "prompt": "For 'Hotel unaware of special requests or notes', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Hotel unaware of special requests or notes",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-77",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Additional deposits or incidentals required unexpectedly'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Additional deposits or incidentals required unexpectedly",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-78",
+    "category": "Voice Matrix",
+    "prompt": "For 'Additional deposits or incidentals required unexpectedly', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Additional deposits or incidentals required unexpectedly",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-79",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Long wait times or poor service at check-in'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. These options are to the discretion of the hotel and not in our control.",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. These options are to the discretion of the hotel and not in our control.",
+    "matrixReference": "Long wait times or poor service at check-in",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-80",
+    "category": "Voice Matrix",
+    "prompt": "For 'Long wait times or poor service at check-in', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Long wait times or poor service at check-in",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-81",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Duplicate bookings made accidentally'?",
+    "options": [
+      "Follow this process: ASK THE HOTELS TO CANCEL DUPLICATES: Please call the hotel and obtain FOC, note the booking accurately with the hotel staff member 's name, (if possible) the cancellation number, and the email address for the hotel manager or front desk. If you do not obtain F...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "ASK THE HOTELS TO CANCEL DUPLICATES: Please call the hotel and obtain FOC, note the booking accurately with the hotel staff member 's name, (if possible) the cancellation number, and the email address for the hotel manager or front desk. If you do not obtain F...",
+    "matrixReference": "Duplicate bookings made accidentally",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-82",
+    "category": "Voice Matrix",
+    "prompt": "For 'Duplicate bookings made accidentally', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES",
+    "matrixReference": "Duplicate bookings made accidentally",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-83",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Room type, Bed type or accessibility features not honored or Modifying Room Request'?",
+    "options": [
+      "Follow this process: 1. Call the hotel and ask them to move the guest to the appropriate room or requested room type 2. If the hotel refuses to do the change complimentary then ask them how much the upgrade or room change will cost. If the hotel agrees to charge a fee or the upgra...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "1. Call the hotel and ask them to move the guest to the appropriate room or requested room type 2. If the hotel refuses to do the change complimentary then ask them how much the upgrade or room change will cost. If the hotel agrees to charge a fee or the upgra...",
+    "matrixReference": "Room type, Bed type or accessibility features not honored or Modifying Room Request",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-84",
+    "category": "Voice Matrix",
+    "prompt": "For 'Room type, Bed type or accessibility features not honored or Modifying Room Request', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: Yes - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: Yes - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Room type, Bed type or accessibility features not honored or Modifying Room Request",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-85",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Promised amenities missing (breakfast, parking, Wi-Fi, view)'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Promised amenities missing (breakfast, parking, Wi-Fi, view)",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-86",
+    "category": "Voice Matrix",
+    "prompt": "For 'Promised amenities missing (breakfast, parking, Wi-Fi, view)', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Promised amenities missing (breakfast, parking, Wi-Fi, view)",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-87",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Rate does not include expected inclusions'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Rate does not include expected inclusions",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-88",
+    "category": "Voice Matrix",
+    "prompt": "For 'Rate does not include expected inclusions', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Rate does not include expected inclusions",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-89",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Hotel requests payment again for a prepaid booking'?",
+    "options": [
+      "Follow this process: 1. Call the Supplier to provide payment for the hotel. 2. If unpaid by the Supplier in 20 minutes create a ticket and advise the hotel we will have this resolved in 24 hours. EXCEPTION IS DERBYSOFT ASK THE CHANNEL MANAGER FOR THE VIRTUAL CARD. IF NOT PROVIDED ...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "1. Call the Supplier to provide payment for the hotel. 2. If unpaid by the Supplier in 20 minutes create a ticket and advise the hotel we will have this resolved in 24 hours. EXCEPTION IS DERBYSOFT ASK THE CHANNEL MANAGER FOR THE VIRTUAL CARD. IF NOT PROVIDED ...",
+    "matrixReference": "Hotel requests payment again for a prepaid booking",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-90",
+    "category": "Voice Matrix",
+    "prompt": "For 'Hotel requests payment again for a prepaid booking', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: YES",
+      "Refund Queue: NO",
+      "Ticket: Yes - Drop Down Option \"Hotel Needs Support\" if unresolved",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES",
+    "matrixReference": "Hotel requests payment again for a prepaid booking",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-91",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Charged more than expected (resort fees or local fees)'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Charged more than expected (resort fees or local fees)",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-92",
+    "category": "Voice Matrix",
+    "prompt": "For 'Charged more than expected (resort fees or local fees)', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Charged more than expected (resort fees or local fees)",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-93",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Price Matching & Complaints regarding Tax Recovery & Fees'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. Note the booking accurately and in detail.",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. Note the booking accurately and in detail.",
+    "matrixReference": "Price Matching & Complaints regarding Tax Recovery & Fees",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-94",
+    "category": "Voice Matrix",
+    "prompt": "For 'Price Matching & Complaints regarding Tax Recovery & Fees', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Price Matching & Complaints regarding Tax Recovery & Fees",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-95",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Currency conversion discrepancies'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Currency conversion discrepancies",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-96",
+    "category": "Voice Matrix",
+    "prompt": "For 'Currency conversion discrepancies', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Currency conversion discrepancies",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-97",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Refund delays after cancellation or modification'?",
+    "options": [
+      "Follow this process: Review and Create a Refund in the Refund Queue",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Review and Create a Refund in the Refund Queue",
+    "matrixReference": "Refund delays after cancellation or modification",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-98",
+    "category": "Voice Matrix",
+    "prompt": "For 'Refund delays after cancellation or modification', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES",
+    "matrixReference": "Refund delays after cancellation or modification",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-99",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Discrepanies from booking refundable vs. non-refundable'?",
+    "options": [
+      "Follow this process: (Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct policy. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the client is lowering the number ...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "(Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct policy. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the client is lowering the number ...",
+    "matrixReference": "Discrepanies from booking refundable vs. non-refundable",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-100",
+    "category": "Voice Matrix",
+    "prompt": "For 'Discrepanies from booking refundable vs. non-refundable', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - for a voucher if rebooking",
+    "matrixReference": "Discrepanies from booking refundable vs. non-refundable",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-101",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Unable to \"Create a Refund\" in the refund queue'?",
+    "options": [
+      "Follow this process: The refund tool is not working",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "The refund tool is not working",
+    "matrixReference": "Unable to \"Create a Refund\" in the refund queue",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-102",
+    "category": "Voice Matrix",
+    "prompt": "For 'Unable to \"Create a Refund\" in the refund queue', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: YES",
+      "Refund Queue: NO",
+      "Ticket: NONE",
+      "Supervisor: YES"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES",
+    "matrixReference": "Unable to \"Create a Refund\" in the refund queue",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-103",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Hotel Calls'?",
+    "options": [
+      "Follow this process: Create a ticket for under \"Hotel Needs Support\", if they wish to speak with a manager please ask them to email VIPRES@HotelPlanner.com to contact our Service Managers.",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Create a ticket for under \"Hotel Needs Support\", if they wish to speak with a manager please ask them to email VIPRES@HotelPlanner.com to contact our Service Managers.",
+    "matrixReference": "Hotel Calls",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-104",
+    "category": "Voice Matrix",
+    "prompt": "For 'Hotel Calls', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: No",
+      "Refund Queue: No",
+      "Ticket: Yes - Drop Down Option \"Hotel Needs Support\"",
+      "Supervisor: No"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ticket: Yes - Drop Down Option \"Hotel Needs Support\"",
+    "matrixReference": "Hotel Calls",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-105",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Supplier Calls'?",
+    "options": [
+      "Follow this process: Create a ticket for review under \"Supplier Needs Support\", if they wish to speak with a manager please ask them to email VIPRES@HotelPlanner.com to contact our Service Managers.",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Create a ticket for review under \"Supplier Needs Support\", if they wish to speak with a manager please ask them to email VIPRES@HotelPlanner.com to contact our Service Managers.",
+    "matrixReference": "Supplier Calls",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-106",
+    "category": "Voice Matrix",
+    "prompt": "For 'Supplier Calls', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: No",
+      "Refund Queue: No",
+      "Ticket: Yes - Drop Down Option \"Supplier Needs Support\"",
+      "Supervisor: No"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ticket: Yes - Drop Down Option \"Supplier Needs Support\"",
+    "matrixReference": "Supplier Calls",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-107",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Group Clients'?",
+    "options": [
+      "Follow this process: Client is unable to contact the agent assigned/planner for their Group Request and/or unable to access their account",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Client is unable to contact the agent assigned/planner for their Group Request and/or unable to access their account",
+    "matrixReference": "Group Clients",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-108",
+    "category": "Voice Matrix",
+    "prompt": "For 'Group Clients', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: Yes",
+      "Refund Queue: No",
+      "Ticket: NONE",
+      "Supervisor: No"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: Yes",
+    "matrixReference": "Group Clients",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-109",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Cancelling Refundable'?",
+    "options": [
+      "Follow this process: If a guest is requesting to cancel a refundable room, select cancel, and confirm their refund was processed. If the refund does not process automatically then put the refund into the refund queue. Do not refund the RPP.",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "If a guest is requesting to cancel a refundable room, select cancel, and confirm their refund was processed. If the refund does not process automatically then put the refund into the refund queue. Do not refund the RPP.",
+    "matrixReference": "Cancelling Refundable",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-110",
+    "category": "Voice Matrix",
+    "prompt": "For 'Cancelling Refundable', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - if not processed automatically",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - if not processed automatically",
+    "matrixReference": "Cancelling Refundable",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-111",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Cancelling Non Refundable'?",
+    "options": [
+      "Follow this process: If a guest is requesting to cancel a non refundable room type (reasons why we would process are agent error, hotel closure or unable to accept the guest, unpredictable or dangerous weather conditions, death, flight cancellations, medical, emergencies, gesture ...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "If a guest is requesting to cancel a non refundable room type (reasons why we would process are agent error, hotel closure or unable to accept the guest, unpredictable or dangerous weather conditions, death, flight cancellations, medical, emergencies, gesture ...",
+    "matrixReference": "Cancelling Non Refundable",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-112",
+    "category": "Voice Matrix",
+    "prompt": "For 'Cancelling Non Refundable', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - when applicable",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - when applicable",
+    "matrixReference": "Cancelling Non Refundable",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-113",
+    "category": "Voice Matrix",
+    "prompt": "According to the Voice Matrix, what is the correct process for 'Conflicting information between hotel and booking provider'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Promise a refund immediately without checking policy.",
+      "Tell the guest to solve it with the hotel alone.",
+      "Transfer the call before documenting anything."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Conflicting information between hotel and booking provider",
+    "sourceType": "voice",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-114",
+    "category": "Voice Matrix",
+    "prompt": "For 'Conflicting information between hotel and booking provider', which support path is explicitly marked YES first?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - if they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - if they accept 15% compensation",
+    "matrixReference": "Conflicting information between hotel and booking provider",
+    "sourceType": "voice-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-115",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Reservation not found at check-in'?",
+    "options": [
+      "Follow this process: 1. Call Supplier, 2. If unconfirmed by the Supplier in 20 minutes, 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their ...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "1. Call Supplier, 2. If unconfirmed by the Supplier in 20 minutes, 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their ...",
+    "matrixReference": "Reservation not found at check-in",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-116",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Reservation not found at check-in', which path is clearly indicated?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: YES"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Reservation not found at check-in",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-117",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Overbooking leading to relocation (“walked” reservation) or Hotel Is Closed Down'?",
+    "options": [
+      "Follow this process: 1. Call Supplier, 2. If unconfirmed by the Supplier in 10 minutes, 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their ...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "1. Call Supplier, 2. If unconfirmed by the Supplier in 10 minutes, 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their ...",
+    "matrixReference": "Overbooking leading to relocation (“walked” reservation) or Hotel Is Closed Down",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-118",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Overbooking leading to relocation (“walked” reservation) or Hotel Is Closed Down', which path is clearly indicated?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: Yes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Overbooking leading to relocation (“walked” reservation) or Hotel Is Closed Down",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-119",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Incorrect guest name or modifying name'?",
+    "options": [
+      "Follow this process: If Name: Call the hotel and ask them to \"add\" the name (not to change the name), 2. If the hotel refuses then call the supplier and ask them to change it. 3. If the supplier is unable please go back to the phone and let the guest know you will rebook them unde...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "If Name: Call the hotel and ask them to \"add\" the name (not to change the name), 2. If the hotel refuses then call the supplier and ask them to change it. 3. If the supplier is unable please go back to the phone and let the guest know you will rebook them unde...",
+    "matrixReference": "Incorrect guest name or modifying name",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-120",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Incorrect guest name or modifying name', which path is clearly indicated?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: No"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Incorrect guest name or modifying name",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-121",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Incorrect dates or modifying dates'?",
+    "options": [
+      "Follow this process: If the issue is the dates: (Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct dates. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the clie...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "If the issue is the dates: (Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct dates. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the clie...",
+    "matrixReference": "Incorrect dates or modifying dates",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-122",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Incorrect dates or modifying dates', which path is clearly indicated?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: No"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Incorrect dates or modifying dates",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-123",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Incorrect number of guests or modifying guest count'?",
+    "options": [
+      "Follow this process: If the property is in the USA and not a resort: Call the front desk and have the reservation updated for the correct number of guests. If the hotel property is outside the USA or is a resort: 1. Create a voucher via the refund queue and rebook the guest for th...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "If the property is in the USA and not a resort: Call the front desk and have the reservation updated for the correct number of guests. If the hotel property is outside the USA or is a resort: 1. Create a voucher via the refund queue and rebook the guest for th...",
+    "matrixReference": "Incorrect number of guests or modifying guest count",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-124",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Incorrect number of guests or modifying guest count', which path is clearly indicated?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: YES"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Incorrect number of guests or modifying guest count",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-125",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Payment declined at check-in despite prepayment'?",
+    "options": [
+      "Follow this process: 1. Call Supplier, 2. If unpaid by the Supplier in 20 minutes 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their new re...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "1. Call Supplier, 2. If unpaid by the Supplier in 20 minutes 3. Create a Voucher and Rebook (if current hotel has inventory) or Relocate by Booking at a near by hotel. ** Do your best to upgrade the client's room type to use full voucher value for their new re...",
+    "matrixReference": "Payment declined at check-in despite prepayment",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-126",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Payment declined at check-in despite prepayment', which path is clearly indicated?",
+    "options": [
+      "Slack: YES - Only for same day check in's AND DERBYSOFT. DERBYSOFT VIRTUAL CARDS WILL COME FROM HOTELPLANNER. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's AND DERBYSOFT. DERBYSOFT VIRTUAL CARDS WILL COME FROM HOTELPLANNER. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Payment declined at check-in despite prepayment",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-127",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Rebooking due to wrong hotel booked or modifying to a new hotel'?",
+    "options": [
+      "Follow this process: (Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct hotel. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the client is lowering the number o...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "(Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct hotel. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the client is lowering the number o...",
+    "matrixReference": "Rebooking due to wrong hotel booked or modifying to a new hotel",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-128",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Rebooking due to wrong hotel booked or modifying to a new hotel', which path is clearly indicated?",
+    "options": [
+      "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Rebooking due to wrong hotel booked or modifying to a new hotel",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-129",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Shuttle not available to get to property'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation toward ordering an UBER or LYFT and create the refund request in the refund queue. If they decline and say it will cost more than the 15% advise the guest they can book an Uber or Lyft and forward the receipt along with their i...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation toward ordering an UBER or LYFT and create the refund request in the refund queue. If they decline and say it will cost more than the 15% advise the guest they can book an Uber or Lyft and forward the receipt along with their i...",
+    "matrixReference": "Shuttle not available to get to property",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-130",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Shuttle not available to get to property', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Shuttle not available to get to property",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-131",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Early check-in or late check-out requests'?",
+    "options": [
+      "Follow this process: Call the hotel and make the request on behalf of the guest.",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Call the hotel and make the request on behalf of the guest.",
+    "matrixReference": "Early check-in or late check-out requests",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-132",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Early check-in or late check-out requests', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: NO",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: NO",
+    "matrixReference": "Early check-in or late check-out requests",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-133",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Early check-in or late check-out not honored'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If not agent error then advise these requests are to the discretion of the hotel. If the guest advises this is due to sales agent error then open a ticket for further review.",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If not agent error then advise these requests are to the discretion of the hotel. If the guest advises this is due to sales agent error then open a ticket for further review.",
+    "matrixReference": "Early check-in or late check-out not honored",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-134",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Early check-in or late check-out not honored', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Early check-in or late check-out not honored",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-135",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Hotel unaware of special requests or notes'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Hotel unaware of special requests or notes",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-136",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Hotel unaware of special requests or notes', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Hotel unaware of special requests or notes",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-137",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Additional deposits or incidentals required unexpectedly'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Additional deposits or incidentals required unexpectedly",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-138",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Additional deposits or incidentals required unexpectedly', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Additional deposits or incidentals required unexpectedly",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-139",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Long wait times or poor service at check-in'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. These options are to the discretion of the hotel and not in our control.",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. These options are to the discretion of the hotel and not in our control.",
+    "matrixReference": "Long wait times or poor service at check-in",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-140",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Long wait times or poor service at check-in', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Long wait times or poor service at check-in",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-141",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Duplicate bookings made accidentally'?",
+    "options": [
+      "Follow this process: ASK THE HOTELS TO CANCEL DUPLICATES: Please call the hotel and obtain FOC, note the booking accurately with the hotel staff member 's name, (if possible) the cancellation number, and the email address for the hotel manager or front desk. If you do not obtain F...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "ASK THE HOTELS TO CANCEL DUPLICATES: Please call the hotel and obtain FOC, note the booking accurately with the hotel staff member 's name, (if possible) the cancellation number, and the email address for the hotel manager or front desk. If you do not obtain F...",
+    "matrixReference": "Duplicate bookings made accidentally",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-142",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Duplicate bookings made accidentally', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES",
+    "matrixReference": "Duplicate bookings made accidentally",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-143",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Room type, Bed type or accessibility features not honored or Modifying Room Request'?",
+    "options": [
+      "Follow this process: 1. Call the hotel and ask them to move the guest to the appropriate room or requested room type 2. If the hotel refuses to do the change complimentary then ask them how much the upgrade or room change will cost. If the hotel agrees to charge a fee or the upgra...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "1. Call the hotel and ask them to move the guest to the appropriate room or requested room type 2. If the hotel refuses to do the change complimentary then ask them how much the upgrade or room change will cost. If the hotel agrees to charge a fee or the upgra...",
+    "matrixReference": "Room type, Bed type or accessibility features not honored or Modifying Room Request",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-144",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Room type, Bed type or accessibility features not honored or Modifying Room Request', which path is clearly indicated?",
+    "options": [
+      "Slack: Yes - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: Yes - Only for same day check in's. NO SLACK FOR FUTURE DATES.",
+    "matrixReference": "Room type, Bed type or accessibility features not honored or Modifying Room Request",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-145",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Promised amenities missing (breakfast, parking, Wi-Fi, view)'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Promised amenities missing (breakfast, parking, Wi-Fi, view)",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-146",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Promised amenities missing (breakfast, parking, Wi-Fi, view)', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Promised amenities missing (breakfast, parking, Wi-Fi, view)",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-147",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Rate does not include expected inclusions'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Rate does not include expected inclusions",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-148",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Rate does not include expected inclusions', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Rate does not include expected inclusions",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-149",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Hotel requests payment again for a prepaid booking'?",
+    "options": [
+      "Follow this process: 1. Call the Supplier to provide payment for the hotel. 2. If unpaid by the Supplier in 20 minutes create a ticket and advise the hotel we will have this resolved in 24 hours. EXCEPTION IS DERBYSOFT ASK THE CHANNEL MANAGER FOR THE VIRTUAL CARD. IF NOT PROVIDED ...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "1. Call the Supplier to provide payment for the hotel. 2. If unpaid by the Supplier in 20 minutes create a ticket and advise the hotel we will have this resolved in 24 hours. EXCEPTION IS DERBYSOFT ASK THE CHANNEL MANAGER FOR THE VIRTUAL CARD. IF NOT PROVIDED ...",
+    "matrixReference": "Hotel requests payment again for a prepaid booking",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-150",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Hotel requests payment again for a prepaid booking', which path is clearly indicated?",
+    "options": [
+      "Slack: YES",
+      "Refund Queue: NO",
+      "Ticket: Yes - Drop Down Option \"Hotel Needs Support\" if unresolved",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES",
+    "matrixReference": "Hotel requests payment again for a prepaid booking",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-151",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Charged more than expected (resort fees or local fees)'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Charged more than expected (resort fees or local fees)",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-152",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Charged more than expected (resort fees or local fees)', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Charged more than expected (resort fees or local fees)",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-153",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Price Matching & Complaints regarding Tax Recovery & Fees'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. Note the booking accurately and in detail.",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. Note the booking accurately and in detail.",
+    "matrixReference": "Price Matching & Complaints regarding Tax Recovery & Fees",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-154",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Price Matching & Complaints regarding Tax Recovery & Fees', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Price Matching & Complaints regarding Tax Recovery & Fees",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-155",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Currency conversion discrepancies'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Currency conversion discrepancies",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-156",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Currency conversion discrepancies', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - If they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - If they accept 15% compensation",
+    "matrixReference": "Currency conversion discrepancies",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-157",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Refund delays after cancellation or modification'?",
+    "options": [
+      "Follow this process: Review and Create a Refund in the Refund Queue",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Review and Create a Refund in the Refund Queue",
+    "matrixReference": "Refund delays after cancellation or modification",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-158",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Refund delays after cancellation or modification', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES",
+    "matrixReference": "Refund delays after cancellation or modification",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-159",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Discrepanies from booking refundable vs. non-refundable'?",
+    "options": [
+      "Follow this process: (Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct policy. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the client is lowering the number ...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "(Prepaid) 1. Create a voucher via the refund queue and rebook the guest for the correct policy. ** Do your best to upgrade the client's room type to use full voucher value for their new reservation** The exception would be in the client is lowering the number ...",
+    "matrixReference": "Discrepanies from booking refundable vs. non-refundable",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-160",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Discrepanies from booking refundable vs. non-refundable', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - for a voucher if rebooking",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - for a voucher if rebooking",
+    "matrixReference": "Discrepanies from booking refundable vs. non-refundable",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-161",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Unable to \"Create a Refund\" in the refund queue'?",
+    "options": [
+      "Follow this process: The refund tool is not working",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "The refund tool is not working",
+    "matrixReference": "Unable to \"Create a Refund\" in the refund queue",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-162",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Unable to \"Create a Refund\" in the refund queue', which path is clearly indicated?",
+    "options": [
+      "Slack: YES",
+      "Refund Queue: NO",
+      "Ticket: NONE",
+      "Supervisor: YES"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: YES",
+    "matrixReference": "Unable to \"Create a Refund\" in the refund queue",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-163",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Hotel Calls'?",
+    "options": [
+      "Follow this process: Create a ticket for under \"Hotel Needs Support\", if they wish to speak with a manager please ask them to email VIPRES@HotelPlanner.com to contact our Service Managers.",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Create a ticket for under \"Hotel Needs Support\", if they wish to speak with a manager please ask them to email VIPRES@HotelPlanner.com to contact our Service Managers.",
+    "matrixReference": "Hotel Calls",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-164",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Hotel Calls', which path is clearly indicated?",
+    "options": [
+      "Slack: No",
+      "Refund Queue: No",
+      "Ticket: Yes - Drop Down Option \"Hotel Needs Support\"",
+      "Supervisor: No"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ticket: Yes - Drop Down Option \"Hotel Needs Support\"",
+    "matrixReference": "Hotel Calls",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-165",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Supplier Calls'?",
+    "options": [
+      "Follow this process: Create a ticket for review under \"Supplier Needs Support\", if they wish to speak with a manager please ask them to email VIPRES@HotelPlanner.com to contact our Service Managers.",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Create a ticket for review under \"Supplier Needs Support\", if they wish to speak with a manager please ask them to email VIPRES@HotelPlanner.com to contact our Service Managers.",
+    "matrixReference": "Supplier Calls",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-166",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Supplier Calls', which path is clearly indicated?",
+    "options": [
+      "Slack: No",
+      "Refund Queue: No",
+      "Ticket: Yes - Drop Down Option \"Supplier Needs Support\"",
+      "Supervisor: No"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ticket: Yes - Drop Down Option \"Supplier Needs Support\"",
+    "matrixReference": "Supplier Calls",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-167",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Group Clients'?",
+    "options": [
+      "Follow this process: Client is unable to contact the agent assigned/planner for their Group Request and/or unable to access their account",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Client is unable to contact the agent assigned/planner for their Group Request and/or unable to access their account",
+    "matrixReference": "Group Clients",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-168",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Group Clients', which path is clearly indicated?",
+    "options": [
+      "Slack: Yes",
+      "Refund Queue: No",
+      "Ticket: NONE",
+      "Supervisor: No"
+    ],
+    "correctIndex": 0,
+    "explanation": "Slack: Yes",
+    "matrixReference": "Group Clients",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-169",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Cancelling Refundable'?",
+    "options": [
+      "Follow this process: If a guest is requesting to cancel a refundable room, select cancel, and confirm their refund was processed. If the refund does not process automatically then put the refund into the refund queue. Do not refund the RPP.",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "If a guest is requesting to cancel a refundable room, select cancel, and confirm their refund was processed. If the refund does not process automatically then put the refund into the refund queue. Do not refund the RPP.",
+    "matrixReference": "Cancelling Refundable",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-170",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Cancelling Refundable', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - if not processed automatically",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - if not processed automatically",
+    "matrixReference": "Cancelling Refundable",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-171",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Cancelling Non Refundable'?",
+    "options": [
+      "Follow this process: If a guest is requesting to cancel a non refundable room type (reasons why we would process are agent error, hotel closure or unable to accept the guest, unpredictable or dangerous weather conditions, death, flight cancellations, medical, emergencies, gesture ...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "If a guest is requesting to cancel a non refundable room type (reasons why we would process are agent error, hotel closure or unable to accept the guest, unpredictable or dangerous weather conditions, death, flight cancellations, medical, emergencies, gesture ...",
+    "matrixReference": "Cancelling Non Refundable",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-172",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Cancelling Non Refundable', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - when applicable",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - when applicable",
+    "matrixReference": "Cancelling Non Refundable",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-173",
+    "category": "Ticket Matrix",
+    "prompt": "According to the Ticket Matrix, what is the correct process for 'Conflicting information between hotel and booking provider'?",
+    "options": [
+      "Follow this process: Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+      "Close the ticket and wait for the guest to reply.",
+      "Promise a full refund before contacting anyone.",
+      "Send the guest to the supplier without workflow steps."
+    ],
+    "correctIndex": 0,
+    "explanation": "Offer the guest 15% compensation and create the refund request in the refund queue. If they decline and ask for more money please have the guest send their receipt or a copy of the charge to Reservations@HotelPlanner.com. Note the booking accurately and in det...",
+    "matrixReference": "Conflicting information between hotel and booking provider",
+    "sourceType": "ticket",
+    "difficulty": "hard",
+    "points": 10
+  },
+  {
+    "id": "q-174",
+    "category": "Ticket Matrix",
+    "prompt": "In the Ticket Matrix for 'Conflicting information between hotel and booking provider', which path is clearly indicated?",
+    "options": [
+      "Slack: NO",
+      "Refund Queue: YES - if they accept 15% compensation",
+      "Ticket: NONE",
+      "Supervisor: NO"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund Queue: YES - if they accept 15% compensation",
+    "matrixReference": "Conflicting information between hotel and booking provider",
+    "sourceType": "ticket-flags",
+    "difficulty": "medium",
+    "points": 10
+  },
+  {
+    "id": "q-175",
+    "category": "Policy Notes",
+    "prompt": "What does the policy note say about 'When requesting FOC or Partial Unused Rooms'?",
+    "options": [
+      "You may not always get FOC so if the hotel denies FOC then ask for FOC minus first night penalty on multiple night reservations. ** it's the hotel's industry standards to charge one night penalty on reservations",
+      "Ignore this note when the guest is frustrated.",
+      "This applies only to hotel walk situations.",
+      "Only supervisors are allowed to mention this note."
+    ],
+    "correctIndex": 0,
+    "explanation": "You may not always get FOC so if the hotel denies FOC then ask for FOC minus first night penalty on multiple night reservations. ** it's the hotel's industry standards to charge one night penalty on reservations",
+    "matrixReference": "When requesting FOC or Partial Unused Rooms",
+    "sourceType": "note",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-176",
+    "category": "Policy Notes",
+    "prompt": "What does the policy note say about 'TEAK (Protecht)'?",
+    "options": [
+      "We will not be removing this when we are processing refunds ** refunding RPP only when the guest asks for it to be removed",
+      "Ignore this note when the guest is frustrated.",
+      "This applies only to hotel walk situations.",
+      "Only supervisors are allowed to mention this note."
+    ],
+    "correctIndex": 0,
+    "explanation": "We will not be removing this when we are processing refunds ** refunding RPP only when the guest asks for it to be removed",
+    "matrixReference": "TEAK (Protecht)",
+    "sourceType": "note",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-177",
+    "category": "Policy Notes",
+    "prompt": "What does the policy note say about 'Ticket Timeline'?",
+    "options": [
+      "Agents will have 72 hours to resolve an issue, if left unresolved in 72 hours the ticket will be transferred to a view for it to be reviewed and solved in house. ** key for this step is in avoiding disputes",
+      "Ignore this note when the guest is frustrated.",
+      "This applies only to hotel walk situations.",
+      "Only supervisors are allowed to mention this note."
+    ],
+    "correctIndex": 0,
+    "explanation": "Agents will have 72 hours to resolve an issue, if left unresolved in 72 hours the ticket will be transferred to a view for it to be reviewed and solved in house. ** key for this step is in avoiding disputes",
+    "matrixReference": "Ticket Timeline",
+    "sourceType": "note",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-178",
+    "category": "Policy Notes",
+    "prompt": "What does the policy note say about 'If a guest declines service support and uses their own card to rebook themselves'?",
+    "options": [
+      "Please have them email their receipt to Reservations@HotelPlanner.com to determine if reimbursement is available",
+      "Ignore this note when the guest is frustrated.",
+      "This applies only to hotel walk situations.",
+      "Only supervisors are allowed to mention this note."
+    ],
+    "correctIndex": 0,
+    "explanation": "Please have them email their receipt to Reservations@HotelPlanner.com to determine if reimbursement is available",
+    "matrixReference": "If a guest declines service support and uses their own card to rebook themselves",
+    "sourceType": "note",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-179",
+    "category": "Policy Notes",
+    "prompt": "What does the policy note say about 'Any Cancellations'?",
+    "options": [
+      "We will always offer to rebook the guest **never leave them without the support they are needing.",
+      "Ignore this note when the guest is frustrated.",
+      "This applies only to hotel walk situations.",
+      "Only supervisors are allowed to mention this note."
+    ],
+    "correctIndex": 0,
+    "explanation": "We will always offer to rebook the guest **never leave them without the support they are needing.",
+    "matrixReference": "Any Cancellations",
+    "sourceType": "note",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-180",
+    "category": "Policy Notes",
+    "prompt": "What does the policy note say about 'Hotel & Reservation Issues'?",
+    "options": [
+      "Instructions Slack​",
+      "Ignore this note when the guest is frustrated.",
+      "This applies only to hotel walk situations.",
+      "Only supervisors are allowed to mention this note."
+    ],
+    "correctIndex": 0,
+    "explanation": "Instructions Slack​",
+    "matrixReference": "Hotel & Reservation Issues",
+    "sourceType": "note",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-181",
+    "category": "Policy Notes",
+    "prompt": "What does the policy note say about 'If the originial booking was made by a voucher'?",
+    "options": [
+      "If the booking is made with a voucher: Follow the same instructions for the escalation reason but you will need to ask the channel manager for a voucher to rebook with a new voucher or refund. YES",
+      "Ignore this note when the guest is frustrated.",
+      "This applies only to hotel walk situations.",
+      "Only supervisors are allowed to mention this note."
+    ],
+    "correctIndex": 0,
+    "explanation": "If the booking is made with a voucher: Follow the same instructions for the escalation reason but you will need to ask the channel manager for a voucher to rebook with a new voucher or refund. YES",
+    "matrixReference": "If the originial booking was made by a voucher",
+    "sourceType": "note",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "q-182",
+    "category": "Policy Notes",
+    "prompt": "What does the policy note say about 'Vouchers with incorrect email'?",
+    "options": [
+      "If the email on the reservation is incorrect, the customer will receive a text message with the voucher details. please make sure to make the new reservation with the correct email address",
+      "Ignore this note when the guest is frustrated.",
+      "This applies only to hotel walk situations.",
+      "Only supervisors are allowed to mention this note."
+    ],
+    "correctIndex": 0,
+    "explanation": "If the email on the reservation is incorrect, the customer will receive a text message with the voucher details. please make sure to make the new reservation with the correct email address",
+    "matrixReference": "Vouchers with incorrect email",
+    "sourceType": "note",
+    "difficulty": "easy",
+    "points": 10
+  }
+]

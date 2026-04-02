@@ -1,0 +1,56 @@
+[
+  {
+    "criterion": "Agent is ready - and available - to receive call",
+    "matrixReference": "Opening / Readiness",
+    "evaluatorCheck": "Agent answers promptly, introduces professionally, and sounds ready to assist with a flight service call.",
+    "sheet": "Matrix Reference - Flights"
+  },
+  {
+    "criterion": "Verification",
+    "matrixReference": "Flight Verification Procedure",
+    "evaluatorCheck": "Confirms first name, last name, reservation number/itinerary, and reason for contact before action.",
+    "sheet": "Matrix Reference - Flights"
+  },
+  {
+    "criterion": "Acknowledges Need / Empathy / Reiteration",
+    "matrixReference": "Customer Handling",
+    "evaluatorCheck": "Acknowledges concern, restates the flight issue, and uses empathetic language.",
+    "sheet": "Matrix Reference - Flights"
+  },
+  {
+    "criterion": "FLYus Process Compliance (Ticket + Escalation + Tools)",
+    "matrixReference": "FlyusService Process",
+    "evaluatorCheck": "Uses Create Flyus Support Ticket, follows Tier 2 workflow, and uses the urgent airport escalation path when applicable.",
+    "sheet": "Matrix Reference - Flights"
+  },
+  {
+    "criterion": "Ownership & Solutioning",
+    "matrixReference": "Issue Resolution",
+    "evaluatorCheck": "Takes ownership, explains the next step clearly, and supports the customer through handoff.",
+    "sheet": "Matrix Reference - Flights"
+  },
+  {
+    "criterion": "Efficiency & Expectations",
+    "matrixReference": "Communication Standards",
+    "evaluatorCheck": "Sets correct 24-hour follow-up expectation, uses hold appropriately, and keeps customer informed.",
+    "sheet": "Matrix Reference - Flights"
+  },
+  {
+    "criterion": "Documentation Quality",
+    "matrixReference": "Ticket Notes",
+    "evaluatorCheck": "Documents issue, requested action, dates/details, urgency, and outcome clearly for Tier 2.",
+    "sheet": "Matrix Reference - Flights"
+  },
+  {
+    "criterion": "Recap & Next Steps",
+    "matrixReference": "Closing Procedure",
+    "evaluatorCheck": "Summarizes outcome, confirms ticket/next step, and closes clearly.",
+    "sheet": "Matrix Reference - Flights"
+  },
+  {
+    "criterion": "Telephone Technique / Communication",
+    "matrixReference": "Call Handling",
+    "evaluatorCheck": "Professional tone, active listening, confidence, control, and no dead air.",
+    "sheet": "Matrix Reference - Flights"
+  }
+]

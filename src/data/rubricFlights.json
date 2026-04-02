@@ -1,0 +1,110 @@
+[
+  {
+    "id": "rubric-calibration-flights-1",
+    "index": 1,
+    "criterion": "Agent is ready - and available - to receive call",
+    "maxPoints": 2,
+    "partialScoreExample": 1,
+    "zeroReason": "No greeting / poor readiness.",
+    "partialReason": "Greeting exists but intro or purpose is incomplete.",
+    "fullReason": "Professional greeting, proper intro, ready to receive the call.",
+    "matrixProcedure": "Correct greeting/intro; professional tone; sets purpose for a flight service call.",
+    "sheet": "Rubric (Calibration) - Flights"
+  },
+  {
+    "id": "rubric-calibration-flights-2",
+    "index": 2,
+    "criterion": "Verification",
+    "maxPoints": 8,
+    "partialScoreExample": 4,
+    "zeroReason": "No verification before process.",
+    "partialReason": "Some required details verified, but one or more key flight fields were missed.",
+    "fullReason": "All required caller and flight reservation details verified before any process.",
+    "matrixProcedure": "First and last name, reservation number / itinerary, and reason for contact confirmed.",
+    "sheet": "Rubric (Calibration) - Flights"
+  },
+  {
+    "id": "rubric-calibration-flights-3",
+    "index": 3,
+    "criterion": "Acknowledges Need / Empathy / Reiteration",
+    "maxPoints": 10,
+    "partialScoreExample": 5,
+    "zeroReason": "No empathy or acknowledgment.",
+    "partialReason": "Acknowledges or shows empathy, but does not fully restate the flight need.",
+    "fullReason": "Acknowledges request, restates flight need, and uses empathetic language.",
+    "matrixProcedure": "Evaluator confirms the customer’s flight need was clearly acknowledged.",
+    "sheet": "Rubric (Calibration) - Flights"
+  },
+  {
+    "id": "rubric-calibration-flights-4",
+    "index": 4,
+    "criterion": "FLYus Process Compliance (Ticket + Escalation + Tools)",
+    "maxPoints": 20,
+    "partialScoreExample": 10,
+    "zeroReason": "Incorrect process or escalation path used.",
+    "partialReason": "Mostly follows the Flyus process but misses a required step, tool, or urgency action.",
+    "fullReason": "Follows the correct Flyus process, uses correct tools, escalation path, and timelines.",
+    "matrixProcedure": "Create Flyus Support Ticket used; Tier 2 workflow explained; urgent airport escalation followed when applicable.",
+    "sheet": "Rubric (Calibration) - Flights"
+  },
+  {
+    "id": "rubric-calibration-flights-5",
+    "index": 5,
+    "criterion": "Ownership & Solutioning",
+    "maxPoints": 10,
+    "partialScoreExample": 5,
+    "zeroReason": "No ownership or weak direction.",
+    "partialReason": "Attempts to help but next step is not fully clear.",
+    "fullReason": "Owns the issue, explains the next step clearly, and supports the customer through handoff.",
+    "matrixProcedure": "Evaluator confirms the agent drove the interaction forward.",
+    "sheet": "Rubric (Calibration) - Flights"
+  },
+  {
+    "id": "rubric-calibration-flights-6",
+    "index": 6,
+    "criterion": "Efficiency & Expectations",
+    "maxPoints": 10,
+    "partialScoreExample": 5,
+    "zeroReason": "No clear expectations or poor hold management.",
+    "partialReason": "Some expectations provided, but follow-up timeline / updates were incomplete.",
+    "fullReason": "Clear 24-hour follow-up expectation, proper hold use, proactive updates, and progress communication.",
+    "matrixProcedure": "Evaluator confirms expectations were managed throughout the call.",
+    "sheet": "Rubric (Calibration) - Flights"
+  },
+  {
+    "id": "rubric-calibration-flights-7",
+    "index": 7,
+    "criterion": "Documentation Quality",
+    "maxPoints": 20,
+    "partialScoreExample": 10,
+    "zeroReason": "Missing or incorrect notes.",
+    "partialReason": "Notes exist but are incomplete, vague, or missing important flight details.",
+    "fullReason": "Ticket notes are complete, accurate, and include all relevant information needed by Tier 2.",
+    "matrixProcedure": "Evaluator checks that notes match the call outcome and include the details needed for follow-up.",
+    "sheet": "Rubric (Calibration) - Flights"
+  },
+  {
+    "id": "rubric-calibration-flights-8",
+    "index": 8,
+    "criterion": "Recap & Next Steps",
+    "maxPoints": 10,
+    "partialScoreExample": 5,
+    "zeroReason": "No recap or unclear ending.",
+    "partialReason": "Some recap provided, but ticket / next step not fully confirmed.",
+    "fullReason": "Clear recap, confirms ticket / next step, and closes professionally.",
+    "matrixProcedure": "Evaluator confirms the close was complete.",
+    "sheet": "Rubric (Calibration) - Flights"
+  },
+  {
+    "id": "rubric-calibration-flights-9",
+    "index": 9,
+    "criterion": "Telephone Technique / Communication",
+    "maxPoints": 10,
+    "partialScoreExample": 5,
+    "zeroReason": "Poor tone, weak listening, or lack of control.",
+    "partialReason": "Generally professional, but pacing, confidence, or listening was inconsistent.",
+    "fullReason": "Strong communication, active listening, confidence, and professional call control.",
+    "matrixProcedure": "Evaluator checks clarity, control, tone, and listening.",
+    "sheet": "Rubric (Calibration) - Flights"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "title": "When requesting FOC or Partial Unused Rooms",
+    "details": "You may not always get FOC so if the hotel denies FOC then ask for FOC minus first night penalty on multiple night reservations.",
+    "note": "** it's the hotel's industry standards to charge one night penalty on reservations"
+  },
+  {
+    "title": "TEAK (Protecht)",
+    "details": "We will not be removing this when we are processing refunds",
+    "note": "** refunding RPP only when the guest asks for it to be removed"
+  },
+  {
+    "title": "Ticket Timeline",
+    "details": "Agents will have 72 hours to resolve an issue, if left unresolved in 72 hours the ticket will be transferred to a view for it to be reviewed and solved in house.",
+    "note": "** key for this step is in avoiding disputes"
+  },
+  {
+    "title": "If a guest declines service support and uses their own card to rebook themselves",
+    "details": "Please have them email their receipt to Reservations@HotelPlanner.com to determine if reimbursement is available",
+    "note": ""
+  },
+  {
+    "title": "Any Cancellations",
+    "details": "We will always offer to rebook the guest",
+    "note": "**never leave them without the support they are needing."
+  },
+  {
+    "title": "Hotel & Reservation Issues",
+    "details": "Instructions",
+    "note": "Slack​"
+  },
+  {
+    "title": "If the originial booking was made by a voucher",
+    "details": "If the booking is made with a voucher: Follow the same instructions for the escalation reason but you will need to ask the channel manager for a voucher to rebook with a new voucher or refund.",
+    "note": "YES"
+  },
+  {
+    "title": "Vouchers with incorrect email",
+    "details": "If the email on the reservation is incorrect, the customer will receive a text message with the voucher details. please make sure to make the new reservation with the correct email address",
+    "note": ""
+  }
+]

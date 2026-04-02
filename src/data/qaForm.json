@@ -1,0 +1,101 @@
+[
+  {
+    "id": "qa-form-1",
+    "index": 1,
+    "criterion": "Agent is ready - and available - to receive call",
+    "maxPoints": 2,
+    "scoreExample": 2,
+    "meetsExample": "NA",
+    "keyChecks": "Correct greeting/intro; professional tone; sets purpose.",
+    "evidenceNotes": "",
+    "sheet": "QA Form"
+  },
+  {
+    "id": "qa-form-2",
+    "index": 2,
+    "criterion": "Must confirm and request all relevant information from the caller. (first and last name, itinerary number, hotel name and booking dates.) before triggering any process.",
+    "maxPoints": 8,
+    "scoreExample": 8,
+    "meetsExample": "NA",
+    "keyChecks": "Agent completes verification process.",
+    "evidenceNotes": "",
+    "sheet": "QA Form"
+  },
+  {
+    "id": "qa-form-3",
+    "index": 3,
+    "criterion": "Acknowledges Need / Empathy / Reiteration",
+    "maxPoints": 10,
+    "scoreExample": 5,
+    "meetsExample": "",
+    "keyChecks": "Acknowledges request; restates need; empathetic language.",
+    "evidenceNotes": "",
+    "sheet": "QA Form"
+  },
+  {
+    "id": "qa-form-4",
+    "index": 4,
+    "criterion": "Matrix Compliance (Process + Escalation + Tools)",
+    "maxPoints": 20,
+    "scoreExample": 10,
+    "meetsExample": "",
+    "keyChecks": "Follows correct matrix steps; uses correct Slack/Refund Queue/Ticket/Supervisor rules; applies required compensation/timelines.",
+    "evidenceNotes": "",
+    "sheet": "QA Form"
+  },
+  {
+    "id": "qa-form-5",
+    "index": 5,
+    "criterion": "Ownership & Solutioning",
+    "maxPoints": 10,
+    "scoreExample": 10,
+    "meetsExample": "",
+    "keyChecks": "Takes ownership, explores solutions, drives the interaction to clear next steps.",
+    "evidenceNotes": "",
+    "sheet": "QA Form"
+  },
+  {
+    "id": "qa-form-6",
+    "index": 6,
+    "criterion": "Efficiency & Expectations",
+    "maxPoints": 10,
+    "scoreExample": 5,
+    "meetsExample": "",
+    "keyChecks": "Sets clear expectations and timeframes, manages hold usage appropriately, provides proactive updates if timelines change, and communicates progress and next steps throughout the process.",
+    "evidenceNotes": "",
+    "sheet": "QA Form"
+  },
+  {
+    "id": "qa-form-7",
+    "index": 7,
+    "criterion": "Documentation Quality",
+    "maxPoints": 20,
+    "scoreExample": null,
+    "meetsExample": "",
+    "keyChecks": "Notes are complete, accurate, and aligned with the action taken.",
+    "evidenceNotes": "",
+    "sheet": "QA Form"
+  },
+  {
+    "id": "qa-form-9",
+    "index": 9,
+    "criterion": "Telephone Technique / Communication",
+    "maxPoints": 10,
+    "scoreExample": 10,
+    "meetsExample": "",
+    "keyChecks": "Clear pace, confidence, active listening, professional call control. and no dead air",
+    "evidenceNotes": "",
+    "sheet": "QA Form"
+  },
+  {
+    "id": "qa-form-8",
+    "index": 8,
+    "criterion": "Recap & Next Steps",
+    "maxPoints": 10,
+    "scoreExample": null,
+    "meetsExample": "",
+    "keyChecks": "Summarizes outcome, confirms next step, and closes clearly.",
+    "evidenceNotes": "",
+    "sheet": "QA Form"
+  }
+]

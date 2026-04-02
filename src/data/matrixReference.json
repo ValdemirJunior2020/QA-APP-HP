@@ -1,0 +1,56 @@
+[
+  {
+    "criterion": "Agent is ready - and available - to receive call",
+    "matrixReference": "Opening / Readiness",
+    "evaluatorCheck": "Agent answers promptly, introduces professionally, and sets purpose.",
+    "sheet": "Matrix Reference"
+  },
+  {
+    "criterion": "Verification",
+    "matrixReference": "Verification Procedure",
+    "evaluatorCheck": "Confirms first name, last name, itinerary number, hotel name, and booking dates before action.",
+    "sheet": "Matrix Reference"
+  },
+  {
+    "criterion": "Acknowledges Need / Empathy / Reiteration",
+    "matrixReference": "Customer Handling",
+    "evaluatorCheck": "Acknowledges concern, restates need, and uses empathetic language.",
+    "sheet": "Matrix Reference"
+  },
+  {
+    "criterion": "Matrix Compliance (Process + Escalation + Tools)",
+    "matrixReference": "Service Matrix",
+    "evaluatorCheck": "Uses correct workflow, escalation path, and required tools according to matrix.",
+    "sheet": "Matrix Reference"
+  },
+  {
+    "criterion": "Ownership & Solutioning",
+    "matrixReference": "Issue Resolution",
+    "evaluatorCheck": "Drives toward resolution and gives the right options.",
+    "sheet": "Matrix Reference"
+  },
+  {
+    "criterion": "Efficiency & Expectations",
+    "matrixReference": "Communication Standards",
+    "evaluatorCheck": "Sets timelines, uses hold correctly, and keeps customer informed.",
+    "sheet": "Matrix Reference"
+  },
+  {
+    "criterion": "Documentation Quality",
+    "matrixReference": "Case Notes",
+    "evaluatorCheck": "Documents issue, action taken, and outcome clearly.",
+    "sheet": "Matrix Reference"
+  },
+  {
+    "criterion": "Recap & Next Steps",
+    "matrixReference": "Closing Procedure",
+    "evaluatorCheck": "Summarizes outcome and confirms next step.",
+    "sheet": "Matrix Reference"
+  },
+  {
+    "criterion": "Telephone Technique / Communication",
+    "matrixReference": "Call Handling",
+    "evaluatorCheck": "Professional tone, active listening, confidence, control. No Dead Air",
+    "sheet": "Matrix Reference"
+  }
+]
